@@ -1,0 +1,5 @@
+Car model: "BMW M4csl" by Mpgs Studios
+Source: https://sketchfab.com/3d-models/bmw-m4csl-b53782a00cc240a191d5d7d005af1423
+License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Changes: geometry heavily simplified (vertex clustering), re-oriented, materials reduced, paint colour changed per car.
+In game the vehicle is called "Sports Car". No BMW logos/badges are included.
